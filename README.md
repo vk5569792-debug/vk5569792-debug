@@ -168,3 +168,31 @@ A concept exploring wearable mixed reality and immersive digital environments.
 [OPEN MY CINEMATIC PORTFOLIO ↗](https://vijay-cinematic-portfolio.vercel.app/)
 
 </div>
+
+---
+
+## VISUAL PROJECT ARCHIVE // 08
+
+<div align="center">
+
+<a href="https://vijay-cinematic-portfolio.vercel.app/">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=130&color=080B12&text=TAARVEX&fontColor=FFFFFF&fontSize=38&desc=AI%20%2F%20SPACE%20%2F%20DEEP%20SPACE&descColor=9CA3AF&descSize=12" width="100%" />
+</a>
+
+<a href="https://vijay-cinematic-portfolio.vercel.app/">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=110&color=101827&text=ORBIT-X&fontColor=FFFFFF&fontSize=32&desc=ORBITAL%20SIMULATION&descColor=9CA3AF&descSize=11" width="100%" />
+</a>
+
+<a href="https://vijay-cinematic-portfolio.vercel.app/">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=110&color=111318&text=TAARVEX%20AIR%20DRIVE&fontColor=FFFFFF&fontSize=30&desc=INTELLIGENT%20CLOUD%20STORAGE&descColor=9CA3AF&descSize=11" width="100%" />
+</a>
+
+<a href="https://vijay-cinematic-portfolio.vercel.app/">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=110&color=171426&text=TAARVEX%20WORLDVIEW&fontColor=FFFFFF&fontSize=30&desc=MIXED%20REALITY%20%2F%20IMMERSIVE%20TECH&descColor=9CA3AF&descSize=11" width="100%" />
+</a>
+
+**FOUR INITIATIVES. ONE FUTURE.**
+
+[EXPLORE THE PORTFOLIO ↗](https://vijay-cinematic-portfolio.vercel.app/)
+
+</div>
