@@ -222,3 +222,23 @@ A concept exploring wearable mixed reality and immersive digital environments.
 **ENGINEERING TOMORROW. EXPLORING BEYOND.**
 
 </div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=2563EB&section=footer" width="100%" />
+
+### BEYOND THE IMAGINABLE.
+
+**VIJAY KUMAR**
+
+AI DEVELOPER · SPACE TECHNOLOGY · FUTURE BUILDER
+
+<img src="https://komarev.com/ghpvc/?username=vk5569792-debug&style=flat-square&color=1E293B&label=PROFILE+VISITS" />
+
+[PORTFOLIO](https://vijay-cinematic-portfolio.vercel.app/) · [LINKEDIN](https://www.linkedin.com/in/vijay-kumar-43bb943b7/) · [GITHUB](https://github.com/vk5569792-debug)
+
+<sub>© 2026 VIJAY KUMAR · BUILT WITH CURIOSITY.</sub>
+
+</div>
