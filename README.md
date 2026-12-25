@@ -196,3 +196,29 @@ A concept exploring wearable mixed reality and immersive digital environments.
 [EXPLORE THE PORTFOLIO ↗](https://vijay-cinematic-portfolio.vercel.app/)
 
 </div>
+
+---
+
+## R&D TELEMETRY // 09
+
+<div align="center">
+
+### GITHUB PERFORMANCE
+
+<img src="https://github-readme-stats.vercel.app/api?username=vk5569792-debug&show_icons=true&theme=transparent&hide_border=true&title_color=FFFFFF&text_color=9CA3AF&icon_color=60A5FA" width="100%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vk5569792-debug&layout=compact&theme=transparent&hide_border=true&title_color=FFFFFF&text_color=9CA3AF" width="70%" />
+
+### CONTRIBUTION ACTIVITY
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vk5569792-debug&bg_color=050508&color=FFFFFF&line=60A5FA&point=FFFFFF&area=true&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+<div align="center">
+
+**ENGINEERING TOMORROW. EXPLORING BEYOND.**
+
+</div>
