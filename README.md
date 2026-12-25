@@ -1,16 +1,14 @@
- <div align="center">
+<div align="center">
 
-# VIJAY KUMAR
-
-### Beyond innovation.
-
-**ARTIFICIAL INTELLIGENCE · SPACE TECHNOLOGY · PRODUCT INNOVATION**
-
-[Portfolio](https://vijay-portfolio-delta-indol.vercel.app) · [LinkedIn](https://www.linkedin.com/in/vijay-kumar-43bb943b7/) · [Email](mailto:vk5569792@gmail.com)
+<img src="https://capsule-render.vercel.app/api?type=rect&height=300&color=080B12&text=VIJAY%20KUMAR&fontColor=FFFFFF&fontSize=55&fontAlignY=40&desc=FUTURE%20SYSTEMS%20%2F%20AI%20%2F%20SPACE%20TECHNOLOGY&descSize=14&descColor=A8B8D4&descAlignY=60" width="100%" />
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=260&color=0b0b0d&text=THINK%20BEYOND.&fontColor=ffffff&fontSize=48&fontAlignY=43&desc=Explore.%20Imagine.%20Build.&descSize=17&descColor=b5b5ba&descAlignY=65" width="100%" />
+# Beyond the imaginable.
+
+### Artificial Intelligence · Space Technology · Innovation
+
+[EXPLORE MY WORK](https://vijay-portfolio-delta-indol.vercel.app) &nbsp; · &nbsp; [CONNECT](https://www.linkedin.com/in/vijay-kumar-43bb943b7/)
 
 </div>
 
@@ -18,64 +16,74 @@
 
 <div align="center">
 
-## A world of possibilities.
+## THE NEXT FRONTIER
+
+*Curiosity drives exploration. Innovation creates possibilities.*
 
 </div>
 
-I’m Vijay Kumar. I explore ideas at the intersection of AI, space technology, and future-facing products.
+I am Vijay Kumar, an aspiring technology innovator exploring artificial intelligence, space systems, and future-facing products.
 
-My focus is turning ambitious concepts into meaningful experiments and technology.
+My work revolves around exploring ambitious concepts and turning ideas into technology experiments.
 
 ---
 
 <div align="center">
 
-# THE TAARVEX UNIVERSE
+# 01 / TAARVEX
 
-*Exploring technology beyond boundaries.*
+### Beyond Earth's boundaries.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=150&color=111827&text=TAARVEX&fontColor=ffffff&fontSize=52&desc=AI%20%7C%20SATELLITE%20RESEARCH%20%7C%20DEEP%20SPACE&descColor=c4cbd6&descSize=13&descAlignY=72" width="100%" />
+<img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=1200&auto=format&fit=crop&q=85" width="100%" />
+
+**Artificial Intelligence. Satellite Research. Deep Space.**
+
+An independent research concept exploring the intersection of AI, satellite technology, and deep-space innovation.
 
 </div>
-
-## 01 — TAARVEX
-
-An independent research concept exploring artificial intelligence, satellite technology, and deep-space innovation.
-
-## 02 — TAARVEX Air Drive
-
-An AI-powered cloud storage concept with intelligent file organization, search, voice commands, and device connectivity.
-
-## 03 — TAARVEX WorldView
-
-A mixed-reality concept exploring immersive digital environments and wearable technology.
-
-## 04 — AI Space Satellite
-
-Exploring satellite systems, space technology, and potential AI applications.
 
 ---
 
 <div align="center">
 
-# THE TECHNOLOGY
+# 02 / THE UNIVERSE
 
-`Python` · `Artificial Intelligence` · `JavaScript` · `HTML` · `CSS` · `Git` · `Space Technology`
+</div>
+
+| PROJECT | EXPLORATION |
+|---|---|
+| **TAARVEX AIR DRIVE** | Intelligent cloud storage, AI search, voice commands and file management. |
+| **TAARVEX WORLDVIEW** | Mixed reality, immersive digital environments and wearable technology. |
+| **AI SPACE SATELLITE** | Satellite systems, space technology and AI applications. |
 
 ---
 
-## CONNECT.
+<div align="center">
 
-**Have an idea? Let's build something meaningful.**
+# 03 / TECHNOLOGY
 
-[Portfolio](https://vijay-portfolio-delta-indol.vercel.app)
+**AREAS OF EXPLORATION**
 
-[GitHub](https://github.com/vk5569792-debug) · [LinkedIn](https://www.linkedin.com/in/vijay-kumar-43bb943b7/) · [Email](mailto:vk5569792@gmail.com)
+`PYTHON` &nbsp; `AI` &nbsp; `JAVASCRIPT` &nbsp; `HTML` &nbsp; `CSS` &nbsp; `GIT` &nbsp; `SPACE TECHNOLOGY`
+
+</div>
+
+---
+
+<div align="center">
+
+# 04 / CONNECT
+
+### The future is built by the curious.
+
+[PORTFOLIO](https://vijay-portfolio-delta-indol.vercel.app)
+
+[LINKEDIN](https://www.linkedin.com/in/vijay-kumar-43bb943b7/) &nbsp; · &nbsp; [GITHUB](https://github.com/vk5569792-debug) &nbsp; · &nbsp; [EMAIL](mailto:vk5569792@gmail.com)
 
 <br/>
 
-<sub>Designed with curiosity. Built for the future.</sub>
+<sub>THINK DIFFERENTLY. EXPLORE FURTHER. BUILD WHAT'S NEXT.</sub>
 
-© Vijay Kumar
+**© VIJAY KUMAR**
 
 </div>
