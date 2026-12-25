@@ -109,3 +109,62 @@ Its ecosystem explores:
 <sub>BUILDING TODAY. EXPLORING TOMORROW.</sub>
 
 </div>
+
+---
+
+## PROJECT ARCHIVE // 07
+
+<div align="center">
+
+### SELECTED INITIATIVES
+
+*Exploring ideas. Engineering possibilities.*
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🚀 TAARVEX
+**AI · SPACE · DEEP-SPACE**
+
+Research initiative exploring artificial intelligence, satellite technology and deep-space systems.
+
+</td>
+<td width="50%" valign="top">
+
+### 🌌 ORBIT-X
+**ORBITAL SIMULATION**
+
+An exploration of orbital mechanics, Earth orbit and solar-system visualization.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ☁️ TAARVEX AIR DRIVE
+**AI · CLOUD · FILE MANAGEMENT**
+
+Concept for intelligent storage, voice commands, AI search and file organization.
+
+</td>
+<td width="50%" valign="top">
+
+### 🥽 TAARVEX WORLDVIEW
+**MIXED REALITY · IMMERSIVE TECH**
+
+A concept exploring wearable mixed reality and immersive digital environments.
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+**EXPLORE THE COMPLETE EXPERIENCE**
+
+[OPEN MY CINEMATIC PORTFOLIO ↗](https://vijay-cinematic-portfolio.vercel.app/)
+
+</div>
