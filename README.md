@@ -1,25 +1,16 @@
+ <div align="center">
 
-<!-- ============================= -->
-<!-- VIJAY KUMAR | GITHUB PROFILE -->
-<!-- ============================= -->
+# VIJAY KUMAR
 
-<div align="center">
+### Beyond innovation.
 
-# Vijay Kumar
+**ARTIFICIAL INTELLIGENCE · SPACE TECHNOLOGY · PRODUCT INNOVATION**
 
-### AI · Space Technology · Product Innovation
-
-Exploring what's possible. Building what comes next.
+[Portfolio](https://vijay-portfolio-delta-indol.vercel.app) · [LinkedIn](https://www.linkedin.com/in/vijay-kumar-43bb943b7/) · [Email](mailto:vk5569792@gmail.com)
 
 <br/>
 
-<a href="https://github.com/vk5569792-debug">GitHub</a> ·
-<a href="https://www.linkedin.com/in/vijay-kumar-43bb943b7/">LinkedIn</a> ·
-<a href="mailto:vk5569792@gmail.com">Email</a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Arial&weight=400&size=24&pause=1600&color=86868B&center=true&vCenter=true&width=650&lines=Artificial+Intelligence;Space+Technology;Building+Ideas+Beyond+Boundaries" alt="Interests" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=260&color=0b0b0d&text=THINK%20BEYOND.&fontColor=ffffff&fontSize=48&fontAlignY=43&desc=Explore.%20Imagine.%20Build.&descSize=17&descColor=b5b5ba&descAlignY=65" width="100%" />
 
 </div>
 
@@ -27,87 +18,63 @@ Exploring what's possible. Building what comes next.
 
 <div align="center">
 
-## Hello, world.
+## A world of possibilities.
 
 </div>
 
-I'm Vijay Kumar — an aspiring technology innovator interested in the intersection of artificial intelligence, space technology, and product development.
+I’m Vijay Kumar. I explore ideas at the intersection of AI, space technology, and future-facing products.
 
-I enjoy exploring ambitious ideas, experimenting with technology, and turning concepts into practical projects.
-
-**My direction:** Build intelligent technology for a future beyond boundaries.
+My focus is turning ambitious concepts into meaningful experiments and technology.
 
 ---
 
 <div align="center">
 
-# Think beyond Earth.
+# THE TAARVEX UNIVERSE
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0d1117&text=TAARVEX&fontColor=ffffff&fontSize=56&fontAlignY=45&desc=AI%20%7C%20Satellite%20Research%20%7C%20Deep%20Space&descAlignY=72&descSize=15" width="100%" alt="TAARVEX banner"/>
+*Exploring technology beyond boundaries.*
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=150&color=111827&text=TAARVEX&fontColor=ffffff&fontSize=52&desc=AI%20%7C%20SATELLITE%20RESEARCH%20%7C%20DEEP%20SPACE&descColor=c4cbd6&descSize=13&descAlignY=72" width="100%" />
 
 </div>
 
-## Featured projects
-
-### 01 — TAARVEX
+## 01 — TAARVEX
 
 An independent research concept exploring artificial intelligence, satellite technology, and deep-space innovation.
 
-### 02 — TAARVEX Air Drive
+## 02 — TAARVEX Air Drive
 
-An AI-powered cloud storage concept focused on intelligent file organization, search, voice commands, and device connectivity.
+An AI-powered cloud storage concept with intelligent file organization, search, voice commands, and device connectivity.
 
-### 03 — TAARVEX WorldView
+## 03 — TAARVEX WorldView
 
 A mixed-reality concept exploring immersive digital environments and wearable technology.
 
-### 04 — AI Space Satellite
+## 04 — AI Space Satellite
 
-An independent exploration of satellite technology, space systems, and AI applications.
-
----
-
-<div align="center">
-
-# Technology.
-
-*Tools and areas I'm exploring.*
-
-</div>
-
-<div align="center">
-
-`Python` `Artificial Intelligence` `JavaScript` `HTML` `CSS` `Git` `Space Technology` `Product Management`
-
-</div>
+Exploring satellite systems, space technology, and potential AI applications.
 
 ---
 
 <div align="center">
 
-# The work in progress.
+# THE TECHNOLOGY
 
-*Every contribution is a step forward.*
+`Python` · `Artificial Intelligence` · `JavaScript` · `HTML` · `CSS` · `Git` · `Space Technology`
+
+---
+
+## CONNECT.
+
+**Have an idea? Let's build something meaningful.**
+
+[Portfolio](https://vijay-portfolio-delta-indol.vercel.app)
+
+[GitHub](https://github.com/vk5569792-debug) · [LinkedIn](https://www.linkedin.com/in/vijay-kumar-43bb943b7/) · [Email](mailto:vk5569792@gmail.com)
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=vk5569792-debug&show_icons=true&hide_border=true&include_all_commits=true&theme=default#gh-light-mode-only" width="48%" alt="GitHub stats light"/>
-<img src="https://github-readme-stats.vercel.app/api?username=vk5569792-debug&show_icons=true&hide_border=true&include_all_commits=true&theme=github_dark#gh-dark-mode-only" width="48%" alt="GitHub stats dark"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=vk5569792-debug&hide_border=true&theme=default#gh-light-mode-only" width="70%" alt="GitHub streak light"/>
-<img src="https://streak-stats.demolab.com?user=vk5569792-debug&hide_border=true&theme=dark#gh-dark-mode-only" width="70%" alt="GitHub streak dark"/>
-
-</div>
-
----
-
-<div align="center">
-
-## Stay curious.
-
-**Designed with curiosity. Built for the future.**
+<sub>Designed with curiosity. Built for the future.</sub>
 
 © Vijay Kumar
 
