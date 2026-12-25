@@ -1,89 +1,111 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=300&color=080B12&text=VIJAY%20KUMAR&fontColor=FFFFFF&fontSize=55&fontAlignY=40&desc=FUTURE%20SYSTEMS%20%2F%20AI%20%2F%20SPACE%20TECHNOLOGY&descSize=14&descColor=A8B8D4&descAlignY=60" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=220&color=050508&text=VIJAY%20KUMAR&fontColor=FFFFFF&fontSize=55&fontAlignY=40&desc=AI%20DEVELOPER%20%7C%20TECHNOLOGY%20ENTHUSIAST%20%7C%20FUTURE%20BUILDER&descSize=13&descColor=A8B8D4&descAlignY=65" width="100%" />
 
 <br/>
 
-# Beyond the imaginable.
+**BENGALURU, INDIA**
 
-### Artificial Intelligence · Space Technology · Innovation
-
-[EXPLORE MY WORK](https://vijay-portfolio-delta-indol.vercel.app) &nbsp; · &nbsp; [CONNECT](https://www.linkedin.com/in/vijay-kumar-43bb943b7/)
+[PORTFOLIO](https://vijay-cinematic-portfolio.vercel.app/) · [LINKEDIN](https://www.linkedin.com/in/vijay-kumar-43bb943b7/) · [EMAIL](mailto:vk5569792@gmail.com)
 
 </div>
 
 ---
 
-<div align="center">
+## OPERATIVE DOSSIER // 01
 
-## THE NEXT FRONTIER
+### About Me
 
-*Curiosity drives exploration. Innovation creates possibilities.*
+I'm Vijay Kumar — an aspiring AI developer and technology enthusiast interested in building intelligent systems and exploring the future of technology.
 
-</div>
+My interests connect three areas:
 
-I am Vijay Kumar, an aspiring technology innovator exploring artificial intelligence, space systems, and future-facing products.
+- Artificial Intelligence and intelligent applications
+- Space technology, satellites and deep-space exploration
+- Cybersecurity and emerging technologies
 
-My work revolves around exploring ambitious concepts and turning ideas into technology experiments.
-
----
-
-<div align="center">
-
-# 01 / TAARVEX
-
-### Beyond Earth's boundaries.
-
-<img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=1200&auto=format&fit=crop&q=85" width="100%" />
-
-**Artificial Intelligence. Satellite Research. Deep Space.**
-
-An independent research concept exploring the intersection of AI, satellite technology, and deep-space innovation.
-
-</div>
+I enjoy turning ambitious ideas into practical experiments, prototypes and digital experiences.
 
 ---
 
-<div align="center">
+## ACTIVE INITIATIVES // 02
 
-# 02 / THE UNIVERSE
+### Selected Projects
 
-</div>
-
-| PROJECT | EXPLORATION |
+| Project | Focus |
 |---|---|
-| **TAARVEX AIR DRIVE** | Intelligent cloud storage, AI search, voice commands and file management. |
-| **TAARVEX WORLDVIEW** | Mixed reality, immersive digital environments and wearable technology. |
-| **AI SPACE SATELLITE** | Satellite systems, space technology and AI applications. |
+| **TAARVEX** | AI, satellite and deep-space research concept |
+| **TAARVEX Air Drive** | AI-powered cloud storage and file management concept |
+| **TAARVEX WorldView** | Mixed-reality and immersive digital experience concept |
+| **ORBIT-X** | Orbital and solar-system simulation concept |
+| **Personal Portfolio** | Cinematic portfolio built with modern web technologies |
+
+Explore my work: [vijay-cinematic-portfolio.vercel.app](https://vijay-cinematic-portfolio.vercel.app/)
 
 ---
 
+## TAARVEX UNIVERSE // 03
+
 <div align="center">
 
-# 03 / TECHNOLOGY
-
-**AREAS OF EXPLORATION**
-
-`PYTHON` &nbsp; `AI` &nbsp; `JAVASCRIPT` &nbsp; `HTML` &nbsp; `CSS` &nbsp; `GIT` &nbsp; `SPACE TECHNOLOGY`
+<img src="https://capsule-render.vercel.app/api?type=rect&height=120&color=050508&text=TAARVEX&fontColor=FFFFFF&fontSize=42&desc=SATELLITE%20%2B%20AI%20%2B%20DEEP-SPACE%20TECHNOLOGY&descSize=11&descColor=A8B8D4" width="100%" />
 
 </div>
 
+**TAARVEX** is an independent research initiative concept originating in India, with ambitions to explore AI, satellite systems and deep-space technology.
+
+Its ecosystem explores:
+
+- **Air Drive:** Intelligent file organization, AI search and voice-driven file management.
+- **WorldView:** Mixed-reality concepts and immersive virtual environments.
+- **Space Research:** Satellite technology, orbital systems and deep-space exploration.
+- **ORBIT-X:** Simulation concepts for understanding orbital mechanics and the solar system.
+
+*These are research concepts and development projects, not claims of an operational satellite, flight authorization or legally established organization.*
+
 ---
+
+## R&D TELEMETRY // 04
+
+### Research Interests
+
+| Domain | Exploration |
+|---|---|
+| Artificial Intelligence | AI applications and intelligent systems |
+| Space Technology | Satellites and orbital systems |
+| Deep Space | Space exploration and mission concepts |
+| Cybersecurity | Digital security and system protection |
+| Simulation | 3D environments and orbital visualization |
+
+---
+
+## CAPABILITY MATRIX // 05
+
+### Technologies & Learning
 
 <div align="center">
 
-# 04 / CONNECT
+<img src="https://skillicons.dev/icons?i=python,c,html,css,js,react,git,github,vscode,linux&theme=dark" />
 
-### The future is built by the curious.
+</div>
 
-[PORTFOLIO](https://vijay-portfolio-delta-indol.vercel.app)
+**Current focus:** AI development · Product thinking · Space technology · Cybersecurity · Web development
 
-[LINKEDIN](https://www.linkedin.com/in/vijay-kumar-43bb943b7/) &nbsp; · &nbsp; [GITHUB](https://github.com/vk5569792-debug) &nbsp; · &nbsp; [EMAIL](mailto:vk5569792@gmail.com)
+---
+
+## COMMUNICATIONS ARRAY // 06
+
+<div align="center">
+
+**Let's connect and explore ideas.**
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-050508?style=for-the-badge&logo=vercel&logoColor=white)](https://vijay-cinematic-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-050508?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vijay-kumar-43bb943b7/)
+[![GitHub](https://img.shields.io/badge/GITHUB-050508?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vk5569792-debug)
+[![Email](https://img.shields.io/badge/EMAIL-050508?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vk5569792@gmail.com)
 
 <br/>
 
-<sub>THINK DIFFERENTLY. EXPLORE FURTHER. BUILD WHAT'S NEXT.</sub>
-
-**© VIJAY KUMAR**
+<sub>BUILDING TODAY. EXPLORING TOMORROW.</sub>
 
 </div>
